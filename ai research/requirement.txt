@@ -1,0 +1,7 @@
+requests
+beautifulsoup4
+lxml
+streamlit
+python-docx
+reportlab
+python-dotenv
